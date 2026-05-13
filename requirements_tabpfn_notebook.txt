@@ -1,0 +1,7 @@
+tabpfn
+scikit-learn
+pandas
+numpy
+matplotlib
+torch
+huggingface_hub
